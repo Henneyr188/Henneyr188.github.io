@@ -34,6 +34,13 @@ header { margin-bottom: 48px; }
   font-weight: 700;
   margin-bottom: 4px;
 }
+.site-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 6px;
+  margin-top: -2px;
+}
 .subtitle { color: #888; font-size: 13px; margin-bottom: 16px; }
 nav { margin: 12px 0 0; }
 nav a {
