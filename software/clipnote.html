@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClipNote ~/software</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="prompt-line"><span>~/site</span> $ cat software/clipnote/README.md</div>
+    <nav>
+      <a href="../index.html">/home</a>
+      <a href="../articles.html">/articles</a>
+      <a href="../software.html" class="active">/software</a>
+      <a href="../about.html">/about</a>
+    </nav>
+  </header>
+
+  <a href="../software.html" class="back-link">← 返回</a>
+
+  <div class="soft-detail-header">
+    <div class="name">ClipNote</div>
+    <div class="version">v0.5 · 2026.03.10 发布</div>
+    <div class="tagline">剪贴板历史管理工具。保存每一次复制，需要时一键找回。</div>
+    <div class="actions">
+      <a href="#">↓ 下载 v0.5 (exe)</a>
+      <a href="#">⌨ 源码</a>
+    </div>
+  </div>
+
+  <div class="soft-detail-body">
+    <div class="screenshot">
+      <div style="padding:40px 20px; color:#888; font-size:13px;">
+        ┌─────────────────────────────────────┐<br>
+        │  &nbsp;  ClipNote                     │<br>
+        │  &nbsp;  ─────────────────────        │<br>
+        │  &nbsp;  🔍 [搜索历史...         ]    │<br>
+        │  &nbsp;                                │<br>
+        │  &nbsp;  2026-03-10 14:23  📋 一段代码  │<br>
+        │  &nbsp;  2026-03-10 14:20  📋 GitHub链接 │<br>
+        │  &nbsp;  2026-03-10 14:15  📋 图片截屏  │<br>
+        │  &nbsp;  ...                           │<br>
+        │  &nbsp;  [共 128 条记录]               │<br>
+        └─────────────────────────────────────┘<br>
+        <div class="caption">↑ 截图：主界面预览</div>
+      </div>
+    </div>
+
+    <h2>简介</h2>
+    <p>ClipNote 是一个 Windows 剪贴板历史管理工具。每次你复制内容（文本、图片、文件路径），它都会自动保存下来。需要的时候打开历史列表，搜索关键词就能找回之前复制过的东西。</p>
+
+    <h2>功能</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <span class="label">自动记录</span>
+        <span class="val">复制即保存，无需手动操作</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">全文搜索</span>
+        <span class="val">搜索历史记录中的任意文字</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">历史容量</span>
+        <span class="val">默认保存最近 500 条记录</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">快捷键</span>
+        <span class="val">Win+Shift+V 一键打开历史</span>
+      </div>
+    </div>
+
+    <h2>为什么做这个</h2>
+    <p>Windows 自带的剪贴板历史（Win+V）功能有限：重启后丢失、不能搜索、不支持图片。ClipNote 解决了这些问题。</p>
+    <p>做开发的经常需要在不同地方复制粘贴代码片段、API key、路径等。有了 ClipNote，再也不怕"刚刚复制的东西找不到了"。</p>
+
+    <h2>使用场景</h2>
+    <ul>
+      <li><strong>找回丢失的复制</strong> — 刚刚复制了什么但忘记保存了</li>
+      <li><strong>代码片段管理</strong> — 常用的代码片段随用随取</li>
+      <li><strong>多段内容拼接</strong> — 多次复制后统一查阅粘贴</li>
+    </ul>
+
+    <hr>
+
+    <h2>更新日志</h2>
+    <div class="changelog">
+      <div class="ver">v0.5 <span class="ver-date">2026.03.10</span></div>
+      <ul>
+        <li>新增：搜索功能（全文检索历史记录）</li>
+        <li>改进：界面重新设计，更简洁</li>
+      </ul>
+      <div class="ver">v0.3 <span class="ver-date">2026.02.01</span></div>
+      <ul>
+        <li>新增：快捷键 Win+Shift+V</li>
+        <li>修复：偶尔漏记的 bug</li>
+      </ul>
+      <div class="ver">v0.1 <span class="ver-date">2026.01.05</span></div>
+      <ul>
+        <li>首次发布，基础记录功能</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <div>~/site $ <span class="cursor"></span></div>
+    <div style="margin-top: 8px;">© 2026 · Built with plain HTML</div>
+  </footer>
+</div>
+</body>
+</html>

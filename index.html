@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>~/</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="prompt-line"><span>~/site</span> $ cat index.md</div>
+    <div class="site-title">PM道长</div>
+    <div class="subtitle">Write code. Write words.</div>
+    <nav>
+      <a href="index.html" class="active">/home</a>
+      <a href="articles.html">/articles</a>
+      <a href="software.html">/software</a>
+      <a href="about.html">/about</a>
+    </nav>
+  </header>
+
+  <!-- ========== Articles Section ========== -->
+  <div class="sec-header">
+    <span class="sec-title">articles</span>
+    <span class="sec-count">(5)</span>
+  </div>
+
+  <div class="article-entry">
+    <span class="article-date">2026.05.15</span>
+    <a href="articles/wsl-dev-year.html" class="article-link">用 WSL 做开发的这一年</a>
+    <span class="article-tag">开发</span>
+  </div>
+  <div class="article-entry">
+    <span class="article-date">2026.04.28</span>
+    <a href="articles/why-simple-framework.html" class="article-link">为什么我放弃了复杂框架</a>
+    <span class="article-tag">思考</span>
+  </div>
+  <div class="article-entry">
+    <span class="article-date">2026.04.10</span>
+    <a href="articles/minimal-reminder-tool.html" class="article-link">做一个极简定时提醒工具</a>
+    <span class="article-tag">项目</span>
+  </div>
+  <div class="article-entry">
+    <span class="article-date">2026.03.22</span>
+    <a href="articles/pm-to-indie-dev.html" class="article-link">从产品经理到独立开发者</a>
+    <span class="article-tag">杂谈</span>
+  </div>
+  <div class="article-entry">
+    <span class="article-date">2026.03.01</span>
+    <a href="articles/learning-rust-in-2026.html" class="article-link">2026 年学 Rust 还来得及吗</a>
+    <span class="article-tag">开发</span>
+  </div>
+
+  <a href="articles.html" class="more-link">$ more articles/  →</a>
+
+  <!-- ========== Software Section ========== -->
+  <div class="sec-header">
+    <span class="sec-title">software</span>
+    <span class="sec-count">(3)</span>
+  </div>
+
+  <div class="software-entry">
+    <a href="software/reminder.html" class="article-link">
+      <span class="article-date" style="min-width:90px">&gt;</span>
+      Reminder
+    </a>
+    <div class="software-desc">Windows 桌面定时提醒。极简，不弹广告，不占资源。</div>
+    <div class="software-meta">v1.2 · 下载</div>
+  </div>
+  <div class="software-entry">
+    <a href="software/clipnote.html" class="article-link">
+      <span class="article-date" style="min-width:90px">&gt;</span>
+      ClipNote
+    </a>
+    <div class="software-desc">剪贴板历史管理。保存每一次复制，支持搜索。</div>
+    <div class="software-meta">v0.5 · 下载</div>
+  </div>
+  <div class="software-entry">
+    <a href="software/marklint.html" class="article-link">
+      <span class="article-date" style="min-width:90px">&gt;</span>
+      MarkLint
+    </a>
+    <div class="software-desc">Markdown 格式检查 CLI 工具。支持 CI 集成。</div>
+    <div class="software-meta">v0.2 · 下载</div>
+  </div>
+
+  <a href="software.html" class="more-link">$ more software/  →</a>
+
+  <footer>
+    <div>~/site $ <span class="cursor"></span></div>
+    <div style="margin-top: 8px;">© 2026 · Built with plain HTML</div>
+  </footer>
+</div>
+</body>
+</html>

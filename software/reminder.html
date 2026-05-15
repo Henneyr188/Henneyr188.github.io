@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reminder ~/software</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="prompt-line"><span>~/site</span> $ cat software/reminder/README.md</div>
+    <nav>
+      <a href="../index.html">/home</a>
+      <a href="../articles.html">/articles</a>
+      <a href="../software.html" class="active">/software</a>
+      <a href="../about.html">/about</a>
+    </nav>
+  </header>
+
+  <a href="../software.html" class="back-link">← 返回</a>
+
+  <!-- Software header -->
+  <div class="soft-detail-header">
+    <div class="name">Reminder</div>
+    <div class="version">v1.2 · 2026.04.01 发布</div>
+    <div class="tagline">Windows 桌面定时提醒工具。极简，不弹广告，不占资源。</div>
+    <div class="actions">
+      <a href="#">↓ 下载 v1.2 (exe)</a>
+      <a href="#">⌨ 源码</a>
+      <a href="#">📋 更新日志</a>
+    </div>
+  </div>
+
+  <!-- Screenshot placeholder -->
+  <div class="soft-detail-body">
+    <div class="screenshot">
+      <div style="padding:60px 20px; color:#888; font-size:13px;">
+        ┌─────────────────────────────────┐<br>
+        │  &nbsp;  Reminder v1.2               │<br>
+        │  &nbsp;  ─────────────────────      │<br>
+        │  &nbsp;  📌 休息一下              │<br>
+        │  &nbsp;  你已经连续工作 45 分钟了      │<br>
+        │  &nbsp;                              │<br>
+        │  &nbsp;  [延迟5分钟] [关闭]           │<br>
+        └─────────────────────────────────┘<br>
+        <div class="caption">↑ 截图：提醒弹窗界面</div>
+      </div>
+    </div>
+
+    <h2>简介</h2>
+    <p>Reminder 是一个 Windows 桌面定时提醒工具。核心功能只有一条：到了设定的时间，弹一个窗口提醒你。</p>
+    <p>没有广告、没有推送、不收集数据、不驻留系统托盘之外的东西。装好之后设置你需要的提醒，然后忘了它的存在。</p>
+
+    <h2>功能</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <span class="label">自定义间隔</span>
+        <span class="val">1 分钟到 24 小时，任意设置</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">自定义内容</span>
+        <span class="val">提醒文字自己写，支持 emoji</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">重复提醒</span>
+        <span class="val">单次 / 每天 / 工作日 三种模式</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">静音模式</span>
+        <span class="val">时间段内不弹出提醒</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">零资源占用</span>
+        <span class="val">内存占用 &lt; 5MB，CPU 接近 0</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">无广告</span>
+        <span class="val">永久免费，没有任何广告位</span>
+      </div>
+    </div>
+
+    <h2>为什么做这个</h2>
+    <p>市面上已有的提醒工具，要么太复杂（各种番茄钟、GTD 集成），要么有广告。我需要的就是一个最简单的工具：到点弹窗，告诉我该做什么。</p>
+    <p>开始做独立开发之后，经常一埋头就是两三个小时。等回过神来脖子已经僵了。用 Reminder 设个 45 分钟的循环提醒，到点起来走动一下，效果不错。</p>
+    <p>后来发现朋友也有类似的需求，就把这个工具整理了发布了。</p>
+
+    <h2>使用场景</h2>
+    <ul>
+      <li><strong>久坐提醒</strong> — 每 45 分钟提醒起来活动</li>
+      <li><strong>喝水提醒</strong> — 每小时提醒喝一次水</li>
+      <li><strong>会议提醒</strong> — 提前 5 分钟提醒下一个会议</li>
+      <li><strong>定时任务</strong> — 每隔一段时间做某件事（比如备份）</li>
+    </ul>
+
+    <h2>技术栈</h2>
+    <pre><code>Electron + JS
+无后端依赖
+配置文件存储在 %APPDATA%/Reminder/config.json
+单 exe 文件发布（NSIS 打包）</code></pre>
+
+    <hr>
+
+    <h2>更新日志</h2>
+    <div class="changelog">
+      <div class="ver">v1.2 <span class="ver-date">2026.04.01</span></div>
+      <ul>
+        <li>新增：静音模式（指定时间段不弹提醒）</li>
+        <li>新增：工作日重复模式</li>
+        <li>改进：提醒窗口可拖动位置</li>
+        <li>修复：某些情况下提醒不弹出的 bug</li>
+      </ul>
+      <div class="ver">v1.1 <span class="ver-date">2026.02.15</span></div>
+      <ul>
+        <li>新增：每天重复模式</li>
+        <li>改进：界面微调，字体优化</li>
+      </ul>
+      <div class="ver">v1.0 <span class="ver-date">2026.01.10</span></div>
+      <ul>
+        <li>首次发布</li>
+        <li>基础提醒功能：自定义间隔 + 自定义内容</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <div>~/site $ <span class="cursor"></span></div>
+    <div style="margin-top: 8px;">© 2026 · Built with plain HTML</div>
+  </footer>
+</div>
+</body>
+</html>

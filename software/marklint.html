@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarkLint ~/software</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="prompt-line"><span>~/site</span> $ cat software/marklint/README.md</div>
+    <nav>
+      <a href="../index.html">/home</a>
+      <a href="../articles.html">/articles</a>
+      <a href="../software.html" class="active">/software</a>
+      <a href="../about.html">/about</a>
+    </nav>
+  </header>
+
+  <a href="../software.html" class="back-link">← 返回</a>
+
+  <div class="soft-detail-header">
+    <div class="name">MarkLint</div>
+    <div class="version">v0.2 · 2026.02.20 发布</div>
+    <div class="tagline">Markdown 格式检查 CLI 工具。适合 CI 集成和文档规范检查。</div>
+    <div class="actions">
+      <a href="#">↓ 下载 v0.2 (exe)</a>
+      <a href="#">⌨ 源码</a>
+    </div>
+  </div>
+
+  <div class="soft-detail-body">
+    <div class="screenshot">
+      <div style="padding:40px 20px; color:#888; font-size:13px;">
+        ┌─────────────────────────────────────┐<br>
+        │  $ marklint check README.md          │<br>
+        │  ─────────────────────                │<br>
+        │  README.md:12  title too long (78 > 60) │<br>
+        │  README.md:34  link text missing       │<br>
+        │  README.md:45  heading levels skip (# → ###) │<br>
+        │  ─────────────────────                │<br>
+        │  ✘ 3 issues found                    │<br>
+        └─────────────────────────────────────┘<br>
+        <div class="caption">↑ 截图：命令行运行效果</div>
+      </div>
+    </div>
+
+    <h2>简介</h2>
+    <p>MarkLint 是一个命令行 Markdown 格式检查工具。帮你检查 Markdown 文件的格式规范，确保文档风格统一。</p>
+    <p>支持在 CI 流程中自动运行，发现格式问题直接报错退出。</p>
+
+    <h2>功能</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <span class="label">标题检查</span>
+        <span class="val">标题层级不能跳级</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">链接检查</span>
+        <span class="val">空链接、重复链接文字</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">长度检查</span>
+        <span class="val">标题 / 行长度限制</span>
+      </div>
+      <div class="feature-item">
+        <span class="label">自定义规则</span>
+        <span class="val">通过 .marklintrc 配置文件定制</span>
+      </div>
+    </div>
+
+    <h2>使用方法</h2>
+    <pre><code># 检查单个文件
+marklint check README.md
+
+# 检查整个目录
+marklint check ./docs/
+
+# CI 模式（有错误时退出码非零）
+marklint check ./ --ci</code></pre>
+
+    <hr>
+
+    <h2>更新日志</h2>
+    <div class="changelog">
+      <div class="ver">v0.2 <span class="ver-date">2026.02.20</span></div>
+      <ul>
+        <li>新增：自定义规则配置文件 .marklintrc</li>
+        <li>新增：--ci 模式，退出码规范</li>
+      </ul>
+      <div class="ver">v0.1 <span class="ver-date">2026.02.01</span></div>
+      <ul>
+        <li>首次发布，基础检查功能</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <div>~/site $ <span class="cursor"></span></div>
+    <div style="margin-top: 8px;">© 2026 · Built with plain HTML</div>
+  </footer>
+</div>
+</body>
+</html>
